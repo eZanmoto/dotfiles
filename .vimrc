@@ -23,6 +23,8 @@ nnoremap <Leader>M <C-W>\|<C-W>_0
 nnoremap <Leader>H <C-W>_
 nnoremap <Leader>m <C-W>=0
 nnoremap <Leader>w :w<CR>
+nnoremap <Leader>" :split<CR>
+nnoremap <Leader>% :vsplit<CR>
 
 "" Close buffer {{{2
 nnoremap <Down> :bp<bar>sp<bar>bn<bar>bd<CR>
