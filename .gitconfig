@@ -1,5 +1,14 @@
+[alias]
+    drop = checkout --
+	unstage = restore --staged
+[push]
+	default = simple
 [user]
 	email = ezanmoto@gmail.com
 	name = Sean Kelleher
-[push]
-	default = simple
+[core]
+    excludesfile = ~/.config/git/ignore
+[init]
+	defaultBranch = main
+[rerere]
+    enabled = true
